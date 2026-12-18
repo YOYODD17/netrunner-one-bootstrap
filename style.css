@@ -1,0 +1,70 @@
+    body { 
+      background: linear-gradient(180deg, #0a0415 0%, #1a0b2e 100%);
+      min-height: 100vh;
+    }
+    
+    /* Animations */
+    .hover-lift {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(138, 43, 226, 0.3);
+    }
+    
+    .hero-image {
+      filter: drop-shadow(0 20px 60px rgba(138, 43, 226, 0.4));
+    }
+    
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .btn-hover-scale {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .btn-hover-scale:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+    }
+    
+    /* Carousel infini pour les avis */
+    .testimonials-wrapper {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+    }
+    
+    .testimonials-track {
+      display: flex;
+      animation: scroll 20s linear infinite;
+      width: fit-content;
+    }
+    
+    .testimonials-track:hover {
+      animation-play-state: paused;
+    }
+    
+    .testimonial-item {
+      flex: 0 0 auto;
+      width: 350px;
+      margin: 0 1rem;
+    }
+    
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
